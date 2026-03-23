@@ -51,6 +51,24 @@ npm run dev
 
 Open the URL shown in the terminal to see the Pricing page. Change a token in `src/index.css`, save, and the app updates live.
 
+### Dark theme (how to switch)
+
+This project uses a **class-based** theme switch: adding the `dark` class to the `<html>` element activates dark tokens.
+
+- **In the UI**: click the **Dark / Light** toggle in the top banner.
+- **Manually (DevTools console)**:
+
+```js
+document.documentElement.classList.add('dark')   // enable
+document.documentElement.classList.remove('dark') // disable
+```
+
+- **Persistence**: the toggle stores `theme` in `localStorage` (`"light"` or `"dark"`). To reset:
+
+```js
+localStorage.removeItem('theme')
+```
+
 ---
 
 ## Project structure
